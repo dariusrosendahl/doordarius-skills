@@ -1,6 +1,6 @@
 {
   "name": "doordarius-skills",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Darius's personal collection of Claude Code skills for web development, browser automation, and AI-assisted workflows.",
   "author": {
     "name": "Darius Rosendahl",
@@ -15,14 +15,7 @@
     "browser-automation",
     "playwright",
     "web-development",
-    "dutch",
-    "nederlands",
-    "copywriting",
     "llm",
-    "loes",
-    "seo",
-    "hostyourai",
-    "spellcheck",
-    "proofreading"
+    "seo"
   ]
 }

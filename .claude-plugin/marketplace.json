@@ -9,8 +9,8 @@
     {
       "name": "doordarius-skills",
       "source": "./plugins/doordarius-skills",
-      "description": "Personal collection of skills for web development, browser automation, SEO, Dutch copywriting, and AI-assisted workflows.",
-      "version": "0.4.0",
+      "description": "Personal collection of skills for web development, browser automation, SEO, and AI-assisted workflows.",
+      "version": "0.5.0",
       "author": {
         "name": "Darius Rosendahl",
         "email": "darius@doordarius.nl"

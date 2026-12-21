@@ -12,7 +12,6 @@ Skills are short markdown files with frontmatter that teach an AI assistant how 
 | --- | --- |
 | [`efficient-browser-automation`](./plugins/doordarius-skills/skills/efficient-browser-automation/SKILL.md) | Use Playwright CLI + accessibility snapshots instead of screenshots/MCP browser tools |
 | [`seo-technical-expert`](./plugins/doordarius-skills/skills/seo-technical-expert/SKILL.md) | Multi-mode SEO/SEA agent — full audits, GSC analysis, Core Web Vitals, BigQuery, content/copy audits, ads review |
-| [`dutch-copy`](./plugins/doordarius-skills/skills/dutch-copy/SKILL.md) | Dutch copywriting and proofreading via Loes, with prompt-injection and semantic-drift gates before any copy reaches stdout |
 
 ## 30-second install
 
@@ -41,10 +40,7 @@ plugins/doordarius-skills/
 ├── .claude-plugin/plugin.json           # plugin manifest
 └── skills/
     ├── efficient-browser-automation/SKILL.md
-    ├── seo-technical-expert/SKILL.md
-    └── dutch-copy/
-        ├── SKILL.md
-        └── scripts/loes                 # bundled CLI, shell + curl + jq
+    └── seo-technical-expert/SKILL.md
 ```
 
 ## Adding a new skill
